@@ -17,7 +17,7 @@ Databáze obsahuje seznam týmů a seznam zápasů. Záznam týmu obsahuje jeho 
     počet diváků
     počty střel
     popis zápasu
-    seznam gólů obou týmů.
+    seznam gólů obou týmů
 
 #### Záznam gólu obsahuje:
 
