@@ -7,18 +7,18 @@ Ke tvorbě automaticky generované části databáze slouží program MatchXMLGe
 ## Struktura databáze:
 Databáze obsahuje seznam týmů a seznam zápasů. Záznam týmu obsahuje jeho jméno a logo.
 ###Pro zápasy se ukládají tyto parametry: 
-*id
-*datum
-*jméno domácího týmu
-*jméno hostujícího tým
-*seznam hráčů domácího týmu
-*seznam hráčů hostujícího týmu
-*počet diváků
-*počty střel
-*popis zápasu
-*seznam gólů obou týmů.
+    id
+    datum
+    jméno domácího týmu
+    jméno hostujícího tým
+    seznam hráčů domácího týmu
+    seznam hráčů hostujícího týmu
+    počet diváků
+    počty střel
+    popis zápasu
+    seznam gólů obou týmů.
 
 ###Záznam gólu obsahuje:
-minutu, kdy padl
-střelce, který ho dal
-případně hráče, kteří k němu přispěli asistencí
+    minutu, kdy padl
+    střelce, který ho dal
+    případně hráče, kteří k němu přispěli asistencí
